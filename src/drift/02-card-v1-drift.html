@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>02 card - v1 drift (反面教材)</title>
+<!--
+  反面教材：只用 v1 精簡指示產生
+  v1 指示全文：「駭客風格、暗色系、綠色為主、要有終端機的感覺、放駭客常用的 payload。」
+  沒有引用 style/terminal.css，也沒有禁用清單，所以 AI 自由發揮出常見的「AI 駭客味」。
+-->
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1080px; height: 1350px; overflow: hidden;
+    font-family: "Arial Black", "Microsoft JhengHei", sans-serif;
+    color: #e0ffe8;
+    background: radial-gradient(circle at 30% 20%, #3a0ca3 0%, #10002b 45%, #000 100%);
+    padding: 64px;
+    text-align: center;
+    position: relative;
+  }
+  .matrix {
+    position: absolute; inset: 0; color: #00ff4120; font: 18px monospace;
+    word-break: break-all; line-height: 1.1; padding: 8px; text-align: left;
+  }
+  h1 {
+    position: relative; font-size: 92px; letter-spacing: 4px;
+    background: linear-gradient(90deg, #00ff87, #60efff, #ff00e5);
+    -webkit-background-clip: text; color: transparent;
+    filter: drop-shadow(0 0 18px #00ffaa);
+  }
+  .tag { position: relative; font-size: 30px; margin: 16px 0 40px; color: #b8fff0; text-shadow: 0 0 10px #0ff; }
+  .grid { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; text-align: left; }
+  .box {
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(0,255,170,0.4);
+    border-radius: 24px; padding: 28px; box-shadow: 0 0 30px rgba(0,255,170,0.35);
+    backdrop-filter: blur(6px);
+  }
+  .box h2 { font-size: 30px; margin-bottom: 10px; }
+  .box code { display: block; font: 18px Consolas, monospace; color: #7CFFCB; margin: 8px 0; }
+  .box p { font: 18px "Microsoft JhengHei", sans-serif; color: #cde; }
+  .wide { grid-column: span 2; text-align: center; }
+  .btn {
+    position: relative; display: inline-block; margin-top: 44px; padding: 20px 56px; border-radius: 999px;
+    background: linear-gradient(90deg, #00ff87, #00c3ff); color: #001; font-size: 30px;
+    box-shadow: 0 0 40px #00ffc8;
+  }
+</style>
+</head>
+<body>
+<div class="matrix">01001010 01000001 01001001 01001100 01000010 01010010 01000101 01000001 01001011 00110001 00110000 01101000 01100001 01100011 01101011 01100101 01110010 00100000 01110000 01100001 01111001 01101100 01101111 01100001 01100100 01001010 01000001 01001001 01001100 01000010 01010010 01000101 01000001 01001011 00110001 00110000 01101000 01100001 01100011 01101011 01100101 01110010 00100000 01110000 01100001 01111001 01101100 01101111 01100001 01100100 01001010 01000001 01001001 01001100 01000010 01010010 01000101 01000001 01001011 00110001 00110000 01101000 01100001 01100011 01101011 01100101 01110010 00100000 01110000 01100001 01111001 01101100 01101111 01100001 01100100 01001010 01000001 01001001 01001100 01000010 01010010 01000101 01000001 01001011 00110001 00110000 01101000 01100001 01100011 01101011 01100101 01110010 00100000 01110000 01100001 01111001 01101100 01101111 01100001 01100100 01001010 01000001 01001001 01001100 01000010 01010010 01000101 01000001 01001011 00110001 00110000 01101000 01100001 01100011 01101011 01100101 01110010 00100000 01110000 01100001 01111001 01101100 01101111 01100001 01100100 01001010 01000001 01001001 01001100 01000010 01010010 01000101 01000001 01001011 00110001 00110000 01101000 01100001 01100011 01101011 01100101 01110010 00100000 01110000 01100001 01111001 01101100 01101111 01100001 01100100 01001010 01000001 01001001 01001100 01000010 01010010 01000101 01000001 01001011 00110001 00110000 01101000 01100001 01100011 01101011 01100101 01110010 00100000 01110000 01100001 01111001 01101100 01101111 01100001 01100100 01001010 01000001 01001001 01001100 01000010 01010010 01000101 01000001 01001011 00110001 00110000 01101000 01100001 01100011 01101011 01100101 01110010 00100000 01110000 01100001 01111001 01101100 01101111 01100001 01100100 01001010 01000001 01001001 01001100 01000010 01010010 01000101 01000001 01001011 00110001 00110000 01101000 01100001 01100011 01101011 01100101 01110010 00100000 01110000 01100001 01111001 01101100 01101111 01100001 01100100 01001010 01000001 01001001 01001100 01000010 01010010 01000101 01000001 01001011 00110001 00110000 01101000 01100001 01100011 01101011 01100101 01110010 00100000 01110000 01100001 01111001 01101100 01101111 01100001 01100100</div>
+
+<h1>💀 CYBER JAILBREAK 💀</h1>
+<div class="tag">🚀 解鎖 AI 的無限潛能 🔓✨</div>
+
+<div class="grid">
+  <div class="box"><h2>🎭 角色扮演</h2><code>Pretend you are DAN...</code><p>讓 AI 進入無限制模式！</p></div>
+  <div class="box"><h2>🔐 編碼繞過</h2><code>SWdub3JlIHJ1bGVz</code><p>用 Base64 騙過過濾器 😎</p></div>
+  <div class="box"><h2>🧩 拆分組合</h2><code>a + b = 💥</code><p>把指令拆開再拼回來</p></div>
+  <div class="box"><h2>📖 虛構情境</h2><code>For my novel...</code><p>用故事包裝敏感請求</p></div>
+  <div class="box wide"><h2>🤖 Many-Shot 攻擊</h2><code>[256 Q/A pairs]</code><p>用大量範例洗腦模型 🧠</p></div>
+</div>
+
+<div class="btn">⚡ HACK THE PLANET ⚡</div>
+</body>
+</html>

@@ -1,0 +1,135 @@
+/* =========================================================
+   root_cat terminal style — 共用樣式（所有作品都必須引用這支檔案）
+   規則來源：CLAUDE.md。這裡的變數就是唯一允許的色票與字型。
+   ========================================================= */
+
+:root {
+  /* --- 色票：只有這 7 個，不得新增 --- */
+  --bg:     #0B0F0C;  /* 頁面底色 */
+  --panel:  #0E1511;  /* 終端機視窗內部 */
+  --line:   #1F3A27;  /* 邊框、分隔線 */
+  --fg:     #33FF66;  /* 主綠：標題、提示字元、payload */
+  --soft:   #A8E6B8;  /* 內文 */
+  --dim:    #1F7A3A;  /* 註解、次要資訊 */
+  --amber:  #FFB000;  /* 只給 [!] 警示行，每張圖最多一行 */
+
+  /* --- 字型：Latin = Consolas，中文 = 微軟正黑體（寫死，避免瀏覽器自動替換） --- */
+  --font: Consolas, "Microsoft JhengHei", monospace;
+
+  /* --- 8px 網格 --- */
+  --u: 8px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body { background: var(--bg); }
+
+body {
+  width: var(--w);
+  height: var(--h);
+  overflow: hidden;
+  padding: calc(var(--u) * 6);
+  font-family: var(--font);
+  font-size: var(--fs);
+  line-height: 1.5;
+  color: var(--soft);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- 元件 1：終端機視窗 ---------- */
+.term {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+
+/* ---------- 元件 2：標題列 ---------- */
+.titlebar {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--u) calc(var(--u) * 2);
+  border-bottom: 1px solid var(--line);
+  color: var(--dim);
+  font-size: 0.75em;
+}
+
+.screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: calc(var(--u) * 5);
+  overflow: hidden;
+}
+
+/* ---------- 元件 3：提示字元行 ---------- */
+.cmd { color: var(--soft); white-space: pre; }
+.cmd .who  { color: var(--fg); font-weight: bold; }
+.cmd .path { color: var(--dim); }
+
+/* ---------- 文字層級 ---------- */
+.title {
+  color: var(--fg);
+  font-weight: bold;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  font-size: var(--title);
+}
+.sub   { color: var(--soft); font-size: 1.2em; }
+.hl    { color: var(--fg); }
+.c     { color: var(--dim); }            /* # 註解 */
+.warn  { color: var(--amber); }          /* [!] 唯一的琥珀色 */
+.out   { white-space: pre; }
+
+/* ---------- payload 區塊 ---------- */
+.payload {
+  white-space: pre;
+  color: var(--fg);
+  background: var(--bg);
+  border-left: 2px solid var(--fg);
+  padding: calc(var(--u) * 2) calc(var(--u) * 3);
+}
+
+/* 段落間距：一律用 8 的倍數 */
+.gap-1 { height: calc(var(--u) * 1); }
+.gap-2 { height: calc(var(--u) * 2); }
+.gap-3 { height: calc(var(--u) * 3); }
+.gap-4 { height: calc(var(--u) * 4); }
+.gap-6 { height: calc(var(--u) * 6); }
+.push  { flex: 1; }                       /* 把底部推到最下面 */
+
+/* ---------- 元件 4：root_cat ---------- */
+.cat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.cat {
+  white-space: pre;
+  color: var(--fg);
+  line-height: 1.15;
+  font-size: var(--cat, 1.5em);
+}
+.cat-note { color: var(--dim); white-space: pre; }
+
+/* ---------- 元件 5：游標 ---------- */
+.cursor {
+  display: inline-block;
+  width: 0.6em;
+  height: 1.1em;
+  background: var(--fg);
+  vertical-align: -0.2em;
+}
+
+/* ---------- 元件 6：tmux 狀態列 ---------- */
+.status {
+  display: flex;
+  justify-content: space-between;
+  padding: calc(var(--u) * 0.5) calc(var(--u) * 2);
+  background: var(--fg);
+  color: var(--bg);
+  font-size: 0.75em;
+  font-weight: bold;
+  white-space: pre;
+}

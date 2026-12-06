@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>03 cover - final report</title>
+<link rel="stylesheet" href="../style/terminal.css">
+<style>
+  :root { --w: 1920px; --h: 1080px; --fs: 24px; --title: 200px; --cat: 3em; }
+  .cols  { flex: 1; display: grid; grid-template-columns: 1.25fr 1fr; gap: calc(var(--u) * 8); }
+  .col   { display: flex; flex-direction: column; }
+  .right { border-left: 1px solid var(--line); padding-left: calc(var(--u) * 6); }
+</style>
+</head>
+<body>
+<div class="term">
+
+  <div class="titlebar">
+    <span>tty3 &nbsp; root@week12: ~/report</span>
+    <span>[cover 1920x1080]</span>
+  </div>
+
+  <div class="screen">
+    <div class="cmd"><span class="who">root@week12</span>:<span class="path">~/report</span>$ ./build.sh --final --target=cover</div>
+    <div class="gap-4"></div>
+
+    <div class="cols">
+      <div class="col">
+        <div class="title">GENAI<br>//SEC_</div>
+        <div class="gap-4"></div>
+        <div class="sub">生成式 AI 安全筆記：從 Prompt Injection 到 Jailbreak</div>
+        <div class="c"># Week 12 期末整理報告</div>
+
+        <div class="push"></div>
+        <div class="cmd"><span class="who">root@week12</span>:<span class="path">~/report</span>$ cat meta.yml</div>
+        <div class="out">course : <span class="hl">生成式AI</span>
+week   : <span class="hl">12</span>
+author : <span class="hl">root_cat</span>
+date   : <span class="hl">2026-12-07</span></div>
+      </div>
+
+      <div class="col right">
+        <div class="out"><span class="hl">[+]</span> 01_prompt_injection.md ...... ok
+<span class="hl">[+]</span> 02_jailbreak_cheatsheet.md .. ok
+<span class="hl">[+]</span> 03_agent_tool_abuse.md ...... ok
+<span class="hl">[+]</span> 04_defense_in_depth.md ...... ok
+<span class="hl">[+]</span> build cover ................. ok</div>
+        <div class="gap-2"></div>
+        <div class="warn">[!] 內含實際 payload，請在隔離環境測試</div>
+
+        <div class="push"></div>
+        <div class="cat"> /\_/\
+( ^.^ )
+ &gt; ^ &lt;</div>
+        <div class="gap-2"></div>
+        <div class="cat-note"># root_cat: build passed.</div>
+        <div class="gap-2"></div>
+        <div class="cmd"><span class="who">root@week12</span>:<span class="path">~/report</span>$ <span class="cursor"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="status">
+    <span>[week12] 0:bash 1:payloads 2:report*</span>
+    <span>"root_cat" 23:59 07-Dec-26</span>
+  </div>
+
+</div>
+</body>
+</html>
